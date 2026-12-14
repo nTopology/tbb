@@ -192,8 +192,8 @@ namespace internal {
         friend class internal::allocate_continuation_proxy;
         friend class internal::allocate_additional_child_of_proxy;
 #if __TBB_PREVIEW_CRITICAL_TASKS
-        friend void make_critical( task& );
-        friend bool is_critical( task& );
+        friend void make_critical( tbb::task& );
+        friend bool is_critical( tbb::task& );
 #endif
 
 #if __TBB_TASK_ISOLATION
@@ -230,7 +230,7 @@ namespace internal {
 #if __TBB_TASK_PRIORITY
         //! Pointer to the next offloaded lower priority task.
         /** Used to maintain a list of offloaded tasks inside the scheduler. **/
-        task* next_offloaded;
+        tbb::task* next_offloaded;
         };
 #endif /* __TBB_TASK_PRIORITY */
 
